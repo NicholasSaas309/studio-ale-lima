@@ -1,0 +1,12 @@
+# Arquivos de origem que NÃO vão para o site publicado
+# (o logo já foi copiado para assets/img/logo.png; os vídeos para videos/trabalho-*.mp4)
+LOGO ALE LIMA/
+videos/snapgram.io_*.mp4
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vercel
+node_modules/
